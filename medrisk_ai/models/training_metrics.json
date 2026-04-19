@@ -1,0 +1,229 @@
+{
+  "logistic": {
+    "model_name": "Logistic Regression",
+    "accuracy": 0.8364,
+    "precision_macro": 0.7171,
+    "recall_macro": 0.7358,
+    "f1_macro": 0.7256,
+    "roc_auc_macro": 0.9541,
+    "confusion_matrix": [
+      [
+        246,
+        20,
+        0,
+        0
+      ],
+      [
+        7,
+        63,
+        13,
+        0
+      ],
+      [
+        0,
+        9,
+        19,
+        12
+      ],
+      [
+        0,
+        0,
+        11,
+        40
+      ]
+    ],
+    "per_class": {
+      "Low": {
+        "precision": 0.9723,
+        "recall": 0.9248,
+        "f1": 0.948,
+        "support": 266
+      },
+      "Medium": {
+        "precision": 0.6848,
+        "recall": 0.759,
+        "f1": 0.72,
+        "support": 83
+      },
+      "High": {
+        "precision": 0.4419,
+        "recall": 0.475,
+        "f1": 0.4578,
+        "support": 40
+      },
+      "Critical": {
+        "precision": 0.7692,
+        "recall": 0.7843,
+        "f1": 0.7767,
+        "support": 51
+      }
+    },
+    "cv_f1_mean": 0.8135,
+    "cv_f1_std": 0.0163
+  },
+  "random_forest": {
+    "model_name": "Random Forest",
+    "accuracy": 0.8477,
+    "precision_macro": 0.7429,
+    "recall_macro": 0.7515,
+    "f1_macro": 0.747,
+    "roc_auc_macro": 0.9611,
+    "confusion_matrix": [
+      [
+        250,
+        16,
+        0,
+        0
+      ],
+      [
+        11,
+        60,
+        12,
+        0
+      ],
+      [
+        0,
+        10,
+        20,
+        10
+      ],
+      [
+        0,
+        1,
+        7,
+        43
+      ]
+    ],
+    "per_class": {
+      "Low": {
+        "precision": 0.9579,
+        "recall": 0.9398,
+        "f1": 0.9488,
+        "support": 266
+      },
+      "Medium": {
+        "precision": 0.6897,
+        "recall": 0.7229,
+        "f1": 0.7059,
+        "support": 83
+      },
+      "High": {
+        "precision": 0.5128,
+        "recall": 0.5,
+        "f1": 0.5063,
+        "support": 40
+      },
+      "Critical": {
+        "precision": 0.8113,
+        "recall": 0.8431,
+        "f1": 0.8269,
+        "support": 51
+      }
+    },
+    "cv_f1_mean": 0.9503,
+    "cv_f1_std": 0.0049
+  },
+  "xgboost": {
+    "model_name": "XGBoost",
+    "accuracy": 0.8545,
+    "precision_macro": 0.7616,
+    "recall_macro": 0.7623,
+    "f1_macro": 0.7619,
+    "roc_auc_macro": 0.9651,
+    "confusion_matrix": [
+      [
+        252,
+        14,
+        0,
+        0
+      ],
+      [
+        13,
+        60,
+        9,
+        1
+      ],
+      [
+        0,
+        9,
+        23,
+        8
+      ],
+      [
+        0,
+        1,
+        9,
+        41
+      ]
+    ],
+    "per_class": {
+      "Low": {
+        "precision": 0.9509,
+        "recall": 0.9474,
+        "f1": 0.9492,
+        "support": 266
+      },
+      "Medium": {
+        "precision": 0.7143,
+        "recall": 0.7229,
+        "f1": 0.7186,
+        "support": 83
+      },
+      "High": {
+        "precision": 0.561,
+        "recall": 0.575,
+        "f1": 0.5679,
+        "support": 40
+      },
+      "Critical": {
+        "precision": 0.82,
+        "recall": 0.8039,
+        "f1": 0.8119,
+        "support": 51
+      }
+    },
+    "cv_f1_mean": 0.9623,
+    "cv_f1_std": 0.0059
+  },
+  "feature_names": [
+    "age",
+    "heart_rate",
+    "blood_pressure_sys",
+    "blood_pressure_dia",
+    "spo2",
+    "temperature",
+    "respiratory_rate",
+    "blood_glucose",
+    "shock_index",
+    "hypoxia_flag",
+    "fever_flag",
+    "age_tier",
+    "vital_abnormality_count",
+    "pulse_pressure",
+    "mean_arterial_pressure",
+    "gender_male",
+    "gender_female",
+    "severity_mild",
+    "severity_moderate",
+    "severity_severe",
+    "severity_critical",
+    "history_diabetes",
+    "history_hypertension",
+    "history_cad",
+    "history_copd",
+    "history_asthma",
+    "history_ckd",
+    "history_stroke",
+    "history_cancer",
+    "history_heart_failure"
+  ],
+  "dataset_size": 2200,
+  "train_size": 1760,
+  "test_size": 440,
+  "class_labels": [
+    "Low",
+    "Medium",
+    "High",
+    "Critical"
+  ]
+}

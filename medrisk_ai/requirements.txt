@@ -1,0 +1,33 @@
+# MedRisk AI — Dependencies
+# Core
+fastapi
+uvicorn[standard]
+streamlit
+
+# ML & Data Science
+scikit-learn
+xgboost
+shap
+imbalanced-learn
+pandas
+numpy
+
+# Visualization
+plotly
+seaborn
+matplotlib
+
+# Database
+sqlalchemy
+
+# AI Copilot (Grok xAI uses OpenAI-compatible API)
+openai
+
+# Utilities
+python-dotenv
+python-multipart
+openpyxl
+reportlab
+pydantic
+httpx
+joblib
